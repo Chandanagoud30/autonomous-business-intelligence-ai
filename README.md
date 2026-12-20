@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Autonomous Business Intelligence & AI Agent
 
 An end-to-end Business Intelligence application combining Machine Learning, predictive analytics, and a LangGraph-based workflow to forecast revenue, estimate customer churn risk, and provide business recommendations.
@@ -193,3 +194,7 @@ GitHub: https://github.com/Chandanagoud30
 
 ### Revenue Chart
 ![Revenue Chart](screenshots/screenshotsrevenue-chart.png.png)
+=======
+# autonomous-business-intelligence-ai
+Autonomous Business Intelligence application using Machine Learning, LangGraph, FastAPI and Streamlit.
+>>>>>>> 22a0cc7ded4d3e2d67b6f60c41d4d73cc356e644
